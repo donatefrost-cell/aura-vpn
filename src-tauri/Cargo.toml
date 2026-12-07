@@ -32,7 +32,7 @@ flate2 = "1"
 sha2 = "0.10"
 yaml-rust2 = "0.10"
 winreg = "0.56"
-windows-sys = { version = "0.61", features = [
+windows-sys = { version = "0.101", features = [
     "Win32_Foundation",
     "Win32_Graphics_Dwm",
     "Win32_NetworkManagement_IpHelper",
